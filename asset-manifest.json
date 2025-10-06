@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/Ethenic01/static/css/main.1fb1d462.css",
+    "main.js": "/Ethenic01/static/js/main.7be47611.js",
+    "static/js/453.1d2c5666.chunk.js": "/Ethenic01/static/js/453.1d2c5666.chunk.js",
+    "static/media/cta-banner-img-02.webp": "/Ethenic01/static/media/cta-banner-img-02.9625ae8ef454e71654f2.webp",
+    "static/media/bootstrap-icons.woff?": "/Ethenic01/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/Ethenic01/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "index.html": "/Ethenic01/index.html",
+    "main.1fb1d462.css.map": "/Ethenic01/static/css/main.1fb1d462.css.map",
+    "main.7be47611.js.map": "/Ethenic01/static/js/main.7be47611.js.map",
+    "453.1d2c5666.chunk.js.map": "/Ethenic01/static/js/453.1d2c5666.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1fb1d462.css",
+    "static/js/main.7be47611.js"
+  ]
+}
